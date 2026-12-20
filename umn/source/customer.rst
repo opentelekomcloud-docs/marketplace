@@ -16,7 +16,7 @@ As shown in the picture login to Marketplace as a Customer is straight forward a
    :width: 6.53194in
    :height: 1.69167in
 
-Please be aware that only users which have the “Tenant Administrator” role can login to the Marketplace as a Seller.
+Please be aware that only users which have the “Tenant Administrator” role can login to the Marketplace as a Customer.
 
 .. image:: /_static/images/image4.png
    :width: 6.53194in
